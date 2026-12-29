@@ -1,0 +1,1 @@
+HostelNova Ultimate is a responsive hostel operations suite with demo Admin, Warden and Resident sign-in, resident records, room allocation, payments, attendance, leave requests, complaints, visitors, inventory, staff, notices and reports. Built for GitHub Pages.

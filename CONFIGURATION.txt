@@ -1,0 +1,17 @@
+HOSTELNOVA — PERSONAL PROJECT CONFIGURATION
+
+Replace these placeholders with your own real details before publishing.
+
+Project owner / developer name: [YOUR NAME]
+Contact Gmail: [YOUR GMAIL ADDRESS]
+GitHub username: [YOUR GITHUB USERNAME]
+Repository name: [YOUR REPOSITORY NAME]
+GitHub Pages URL: https://[YOUR GITHUB USERNAME].github.io/[YOUR REPOSITORY NAME]/
+Custom domain (optional): [YOUR OWNED DOMAIN]
+
+IMPORTANT:
+- No personal name, email address, GitHub account or domain has been invented or inserted.
+- You must own/register any custom domain before configuring it in GitHub Pages.
+- Do not put passwords, access tokens, API keys or private credentials in this file or a public repository.
+- GitHub Pages only hosts static files. Demo login is client-side and is not secure authentication.
+- Demo credentials are documented in README.md for testing only.
