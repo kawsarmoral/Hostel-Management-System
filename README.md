@@ -53,7 +53,7 @@ Extract the ZIP and open `index.html` in a modern browser. No npm, build command
 4. Select **Deploy from a branch**, choose `main` and `/(root)`, then Save.
 5. Wait for GitHub Pages to publish your URL.
 
-Example URL format: `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`
+Example URL format: https://kawsarmoral.github.io/Hostel-Management-System/
 
 ## Configuration
 See `CONFIGURATION.txt` for the places to enter your own project owner name, contact email, GitHub username, repository name and custom domain.
